@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Remove Anti-Devtools Wbijasz.pl",
+  "description": "It removes anti-devtools from wbijasz.pl",
+  "version": "1.0",
+  "content_scripts": [
+    {
+      "js": ["scripts/content.js"],
+      "matches": ["https://wbijasz.pl/*"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
